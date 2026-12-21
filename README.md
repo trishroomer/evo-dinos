@@ -54,3 +54,10 @@ This little project wouldn't be possible without the following creations, thank 
 - Characters: Dino Character Sprites by Arks (https://arks.itch.io/dino-characters)
 - Emotes: 16x16 Emotes Pack by DibbelGames (https://dibbelgames.itch.io/16x16-emotes-pack)
 - Food: Crops by SnoopethDuckDuck (https://snoopethduckduck.itch.io/crops)
+
+## 📜 Licensing
+
+This repository contains third-party libraries and assets
+which remain subject to their respective licenses.
+
+No separate license is granted for the original source code.
